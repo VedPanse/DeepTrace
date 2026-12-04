@@ -1,0 +1,74 @@
+{
+  "winner": {
+    "edge": "called",
+    "depth": 1
+  },
+  "development": [
+    [
+      {
+        "edge": "import",
+        "depth": 1
+      },
+      {
+        "exact": 20,
+        "total": 24,
+        "files": 48
+      }
+    ],
+    [
+      {
+        "edge": "import",
+        "depth": 1
+      },
+      {
+        "exact": 20,
+        "total": 24,
+        "files": 48
+      }
+    ],
+    [
+      {
+        "edge": "called",
+        "depth": 1
+      },
+      {
+        "exact": 24,
+        "total": 24,
+        "files": 44
+      }
+    ],
+    [
+      {
+        "edge": "called",
+        "depth": 2
+      },
+      {
+        "exact": 24,
+        "total": 24,
+        "files": 44
+      }
+    ]
+  ],
+  "test": {
+    "all": {
+      "exact": 0,
+      "total": 36,
+      "files": 108
+    },
+    "entry": {
+      "exact": 6,
+      "total": 36,
+      "files": 36
+    },
+    "seed": {
+      "exact": 30,
+      "total": 36,
+      "files": 72
+    },
+    "winner": {
+      "exact": 36,
+      "total": 36,
+      "files": 66
+    }
+  }
+}

@@ -1,0 +1,392 @@
+[
+  {
+    "layout": "direct",
+    "value": 5,
+    "arm": "old",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "direct",
+    "value": 5,
+    "arm": "revised",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "direct",
+    "value": 25,
+    "arm": "old",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "direct",
+    "value": 25,
+    "arm": "revised",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "unused",
+    "value": 5,
+    "arm": "old",
+    "files": [
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "unused",
+    "value": 5,
+    "arm": "revised",
+    "files": [
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "unused",
+    "value": 25,
+    "arm": "old",
+    "files": [
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "unused",
+    "value": 25,
+    "arm": "revised",
+    "files": [
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "module",
+    "value": 5,
+    "arm": "old",
+    "files": [
+      "runner.py"
+    ],
+    "answer": "unknown",
+    "correct": false
+  },
+  {
+    "layout": "module",
+    "value": 5,
+    "arm": "revised",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "module",
+    "value": 25,
+    "arm": "old",
+    "files": [
+      "runner.py"
+    ],
+    "answer": "unknown",
+    "correct": false
+  },
+  {
+    "layout": "module",
+    "value": 25,
+    "arm": "revised",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "constant",
+    "value": 5,
+    "arm": "old",
+    "files": [
+      "runner.py"
+    ],
+    "answer": "unknown",
+    "correct": false
+  },
+  {
+    "layout": "constant",
+    "value": 5,
+    "arm": "revised",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "constant",
+    "value": 25,
+    "arm": "old",
+    "files": [
+      "runner.py"
+    ],
+    "answer": "unknown",
+    "correct": false
+  },
+  {
+    "layout": "constant",
+    "value": 25,
+    "arm": "revised",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "callback",
+    "value": 5,
+    "arm": "old",
+    "files": [
+      "runner.py"
+    ],
+    "answer": "unknown",
+    "correct": false
+  },
+  {
+    "layout": "callback",
+    "value": 5,
+    "arm": "revised",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "callback",
+    "value": 25,
+    "arm": "old",
+    "files": [
+      "runner.py"
+    ],
+    "answer": "unknown",
+    "correct": false
+  },
+  {
+    "layout": "callback",
+    "value": 25,
+    "arm": "revised",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "two hops",
+    "value": 5,
+    "arm": "old",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "unknown",
+    "correct": false
+  },
+  {
+    "layout": "two hops",
+    "value": 5,
+    "arm": "revised",
+    "files": [
+      "config.py",
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "two hops",
+    "value": 25,
+    "arm": "old",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "unknown",
+    "correct": false
+  },
+  {
+    "layout": "two hops",
+    "value": 25,
+    "arm": "revised",
+    "files": [
+      "config.py",
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "direct",
+    "value": 5,
+    "arm": "all",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "direct",
+    "value": 25,
+    "arm": "all",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "unused",
+    "value": 5,
+    "arm": "all",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "unused",
+    "value": 25,
+    "arm": "all",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "module",
+    "value": 5,
+    "arm": "all",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "module",
+    "value": 25,
+    "arm": "all",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "constant",
+    "value": 5,
+    "arm": "all",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "constant",
+    "value": 25,
+    "arm": "all",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "callback",
+    "value": 5,
+    "arm": "all",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "callback",
+    "value": 25,
+    "arm": "all",
+    "files": [
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  },
+  {
+    "layout": "two hops",
+    "value": 5,
+    "arm": "all",
+    "files": [
+      "config.py",
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "no",
+    "correct": true
+  },
+  {
+    "layout": "two hops",
+    "value": 25,
+    "arm": "all",
+    "files": [
+      "config.py",
+      "policy.py",
+      "runner.py"
+    ],
+    "answer": "yes",
+    "correct": true
+  }
+]

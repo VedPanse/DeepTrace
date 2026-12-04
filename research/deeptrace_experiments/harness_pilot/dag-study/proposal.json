@@ -1,0 +1,43 @@
+{
+  "prompt": "Optimize file retrieval from a Python entrypoint. Seed follows local imports. Development exact-set score {'exact': 20, 'total': 24, 'files': 48}. Entrypoint alone scores {'exact': 4, 'total': 24, 'files': 24}. Some imports can be unused. Propose up to three rule configurations using edge = import or called (follow only imported symbols called by name), depth integer 0 to 2. Return JSON object with rules array. No other fields.",
+  "answer": {
+    "rules": [
+      {
+        "edge": "import",
+        "depth": 1
+      },
+      {
+        "edge": "called",
+        "depth": 1
+      },
+      {
+        "edge": "called",
+        "depth": 2
+      }
+    ]
+  },
+  "model": "openai/gpt-5.1",
+  "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 39,
+    "total_tokens": 151,
+    "cost": 0.00053,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00053,
+      "upstream_inference_prompt_cost": 0.00014,
+      "upstream_inference_completions_cost": 0.00039
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
